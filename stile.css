@@ -1,0 +1,54 @@
+@font-face{font-family:Uncial;src:url(fonts/uncial-antiqua.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Almendra;src:url(fonts/almendra-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Almendra;src:url(fonts/almendra-700.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  color-scheme:dark;
+  --bosco:#0f3527;
+  --bosco-scuro:#09231a;
+  --oro:#f0cd6a;
+  --pagina:#efe3b6;
+  --inchiostro:#22200f;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bosco);color:var(--pagina);font:20px/1.45 Almendra,Georgia,serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Uncial,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+p{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--oro);outline-offset:4px}
+
+/* Paesaggio e nome */
+header{position:relative;height:clamp(400px,64vh,680px);background:var(--bosco) url(img/paesaggio.svg) 60% 100%/cover;text-align:center;padding:0 20px}
+header::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--bosco))}
+header>a{position:absolute;right:max(3vw,16px);top:10px;display:flex;align-items:center;min-height:44px;padding:0 6px}
+h1{padding-top:clamp(64px,10vh,110px);font-size:clamp(46px,9vw,124px);color:var(--oro)}
+@supports(background-clip:text){
+  h1{background:linear-gradient(#fff6c9 38%,#f3cf67 60%,#b87f22 88%);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #4a2f0a) drop-shadow(0 5px 10px #04191c)}
+}
+
+/* Schede dei giochi */
+main{max-width:1180px;margin:0 auto;padding:12px 20px 80px}
+h2{color:var(--oro);font-size:clamp(28px,3.4vw,40px);text-align:center;margin-bottom:28px}
+.giochi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+article{display:flex;flex-direction:column;background:var(--pagina);color:var(--inchiostro);padding:14px;border-radius:26px 6px;box-shadow:0 0 0 3px var(--bosco),0 0 0 6px #b98a32,0 18px 40px #04150f}
+article img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px 3px}
+article>div{display:flex;flex-direction:column;flex:1;padding:22px 12px 10px}
+h3{font-size:clamp(30px,3.4vw,42px);margin-bottom:12px}
+.azioni{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:22px}
+.azioni a{display:inline-flex;align-items:center;min-height:48px;font-weight:700}
+.azioni .tasto{padding:0 24px;background:#17553d;color:#fff8d8;text-decoration:none;border-radius:14px 4px}
+.azioni .tasto:hover{background:var(--bosco-scuro)}
+@media(min-width:820px){
+  header{height:min(44vw,780px);background-position:60% calc(100% + 5.4vw)}
+  h1{padding-top:min(3.6vw,64px);font-size:min(8vw,140px)}
+}
+/* Con un solo gioco la scheda si apre come un libro */
+@media(min-width:820px){
+  article:only-child{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}
+  article:only-child>div{padding:12px 24px 12px 32px}
+  article:only-child .azioni{margin-top:0}
+}
+
+footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 36px;padding:20px;background:var(--bosco-scuro);font-size:17px;text-align:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
