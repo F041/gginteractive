@@ -1,54 +1,52 @@
-@font-face{font-family:Uncial;src:url(fonts/uncial-antiqua.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Almendra;src:url(fonts/almendra-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Almendra;src:url(fonts/almendra-700.woff2) format("woff2");font-weight:700;font-display:swap}
-
+/* Hallmark · v2.0.0 · genre: editorial · theme: custom · idea: "lo stemma di ogni gioco fa da copertina" · vibe: "officina, metallo, giochi in vetrina" · paper: slate oklch(0.215 0.012 240) · accent: brass oklch(0.80 0.125 83) · faces: Montserrat (il carattere di INTERACTIVE negli stemmi) · hero: featured game · nav: wordmark and language · footer: one line · job: try · redesign: full */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, la griglia era generica; ogni scheda ora mostra lo stemma del suo gioco */
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   color-scheme:dark;
-  --bosco:#0f3527;
-  --bosco-scuro:#09231a;
-  --oro:#f0cd6a;
-  --pagina:#efe3b6;
-  --inchiostro:#22200f;
+  --color-paper:oklch(0.215 0.012 240);--color-top:oklch(0.165 0.01 240);
+  --color-ink:oklch(0.96 0.005 240);--color-soft:oklch(0.78 0.012 240);
+  --color-accent:oklch(0.80 0.125 83);--color-accent-hover:oklch(0.87 0.11 86);--color-accent-ink:oklch(0.20 0.03 70);
+  --font-body:Montserrat,"Helvetica Neue",Arial,sans-serif;
+  --space-1:4px;--space-2:8px;--space-3:16px;--space-4:24px;--space-5:32px;--space-6:48px;--space-7:80px;
+  --gutter:max(4vw,20px);
 }
+::selection{background:var(--color-accent);color:var(--color-accent-ink)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bosco);color:var(--pagina);font:20px/1.45 Almendra,Georgia,serif;overflow-x:clip}
-img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-family:Uncial,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
-p{margin:0}
-a{color:inherit;text-underline-offset:.2em}
-:focus-visible{outline:3px solid var(--oro);outline-offset:4px}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--color-paper);color:var(--color-ink);font:17px/1.6 var(--font-body)}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
+h1,h2,p{margin:0}
+h2{overflow-wrap:break-word;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+p{text-wrap:pretty}
+.dentro{max-width:1400px;margin-inline:auto;padding-inline:var(--gutter)}
 
-/* Paesaggio e nome */
-header{position:relative;height:clamp(400px,64vh,680px);background:var(--bosco) url(img/paesaggio.svg) 60% 100%/cover;text-align:center;padding:0 20px}
-header::after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,var(--bosco))}
-header>a{position:absolute;right:max(3vw,16px);top:10px;display:flex;align-items:center;min-height:44px;padding:0 6px}
-h1{padding-top:clamp(64px,10vh,110px);font-size:clamp(46px,9vw,124px);color:var(--oro)}
-@supports(background-clip:text){
-  h1{background:linear-gradient(#fff6c9 38%,#f3cf67 60%,#b87f22 88%);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 #4a2f0a) drop-shadow(0 5px 10px #04191c)}
-}
+header{background:var(--color-top)}
+header .dentro{display:flex;align-items:center;justify-content:space-between;padding-block:var(--space-3)}
+h1{width:clamp(190px,21vw,290px);flex:none}
+header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 
-/* Schede dei giochi */
-main{max-width:1180px;margin:0 auto;padding:12px 20px 80px}
-h2{color:var(--oro);font-size:clamp(28px,3.4vw,40px);text-align:center;margin-bottom:28px}
-.giochi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
-article{display:flex;flex-direction:column;background:var(--pagina);color:var(--inchiostro);padding:14px;border-radius:26px 6px;box-shadow:0 0 0 3px var(--bosco),0 0 0 6px #b98a32,0 18px 40px #04150f}
-article img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px 3px}
-article>div{display:flex;flex-direction:column;flex:1;padding:22px 12px 10px}
-h3{font-size:clamp(30px,3.4vw,42px);margin-bottom:12px}
-.azioni{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:22px}
-.azioni a{display:inline-flex;align-items:center;min-height:48px;font-weight:700}
-.azioni .tasto{padding:0 24px;background:#17553d;color:#fff8d8;text-decoration:none;border-radius:14px 4px}
-.azioni .tasto:hover{background:var(--bosco-scuro)}
-@media(min-width:820px){
-  header{height:min(44vw,780px);background-position:60% calc(100% + 5.4vw)}
-  h1{padding-top:min(3.6vw,64px);font-size:min(8vw,140px)}
-}
-/* Con un solo gioco la scheda si apre come un libro */
-@media(min-width:820px){
-  article:only-child{display:grid;grid-template-columns:1.15fr 1fr;align-items:center}
-  article:only-child>div{padding:12px 24px 12px 32px}
-  article:only-child .azioni{margin-top:0}
-}
+.evidenza{background:var(--color-top);padding-bottom:var(--space-6)}
+.evidenza .dentro{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-4) var(--space-6);align-items:center}
+.evidenza h2{font-size:clamp(36px,4vw,60px);line-height:1.05;font-weight:750;letter-spacing:-.025em;margin-bottom:var(--space-3)}
+.evidenza p{font-size:clamp(18px,1.45vw,21px)}
+.azioni{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-4);margin-top:var(--space-4)}
+.azioni a{display:inline-flex;align-items:center;min-height:52px;font-weight:600}
+.azioni .tasto{padding-inline:var(--space-4);background:var(--color-accent);color:var(--color-accent-ink);font-weight:700;text-decoration:none}
+.azioni .tasto:hover{background:var(--color-accent-hover)}
+.azioni .tasto:active{background:var(--color-accent);transform:translateY(1px)}
 
-footer{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 36px;padding:20px;background:var(--bosco-scuro);font-size:17px;text-align:center}
-footer a{display:inline-flex;align-items:center;min-height:44px}
+/* Griglia 3x2: una colonna su telefono, due su tablet, tre su computer */
+.giochi{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-6) var(--space-5);padding-block:var(--space-7)}
+.giochi h2{font-size:24px;font-weight:700;margin:var(--space-3) 0 var(--space-2)}
+.stato{color:var(--color-soft);font-size:15px;margin-top:var(--space-2)}
+
+footer{background:var(--color-top);color:var(--color-soft);font-size:15px}
+footer .dentro{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-5);align-items:center;padding-block:var(--space-4)}
+footer a{color:var(--color-ink)}
+
+@media(min-width:620px){.giochi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.evidenza .dentro{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
+@media(min-width:1000px){.giochi{grid-template-columns:repeat(3,minmax(0,1fr))}}
