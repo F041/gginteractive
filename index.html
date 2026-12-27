@@ -2,6 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src https://gginteractive.contact-ggiordano.workers.dev; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GG Interactive</title>
 <meta name="description" content="GG Interactive è lo studio italiano che sviluppa Viva l’Italia e altri sei giochi in lavorazione.">
@@ -22,69 +23,121 @@
 <body>
 <header>
   <div class="dentro">
-    <h1><img src="img/logo.svg" width="1934" height="422" alt="GG Interactive"></h1>
+    <div class="logo"><img src="img/logo.svg" width="2138" height="380" alt="GG Interactive"></div>
     <a href="en/" lang="en" hreflang="en">English</a>
   </div>
 </header>
 
 <main>
+<section class="apertura">
+  <div class="dentro">
+    <p class="occhiello">Studio italiano di videogiochi</p>
+    <h1>Partiamo da un libro o da un posto vero.</h1>
+  </div>
+</section>
+
 <section class="evidenza">
   <div class="dentro">
-    <img src="img/viva-l-italia.webp" width="1600" height="900" alt="Stemma GG Interactive in legno e ferro con lettere rosse, su una carta d’Italia con il tricolore sabaudo, un fazzoletto rosso e cartucce 9 mm">
+    <img src="img/viva-l-italia.webp" width="1600" height="900" alt="Logo di Viva l’Italia: una stella avorio di cinque petali staccati con un cerchio al centro, in rilievo su fondo rosso scuro">
     <div>
       <h2>Viva l’Italia</h2>
       <p>Piemonte, 1943-1945. Comandi una brigata partigiana a corto di munizioni.</p>
-      <p class="azioni"><a class="tasto" href="https://gg-interactive.itch.io/viva-litalia">Prova la demo tecnica</a> <a href="https://viva-litalia.com">Sito del gioco</a></p>
+      <div class="azioni">
+        <a class="tasto" href="https://gg-interactive.itch.io/viva-litalia">Prova la demo tecnica</a>
+        <a href="https://viva-litalia.com">Sito del gioco</a>
+        <button class="voto" type="button" data-gioco="viva-l-italia" aria-label="Mi interessa: Viva l’Italia" aria-pressed="false" hidden>Mi interessa</button>
+        <span class="avviso" role="status"></span>
+        <span class="totale"></span>
+      </div>
     </div>
   </div>
 </section>
 
+<h2 class="altri dentro">Gli altri sei giochi</h2>
+
 <section class="giochi dentro">
   <article>
-    <img src="img/winteruno-nights.webp" width="1200" height="675" alt="Stemma GG Interactive in pietra e ghiaccio sulla neve, accanto a un Modulo 4-Bis respinto" loading="lazy">
-    <h2>Winteruno Nights</h2>
+    <img src="img/winteruno-nights.webp" width="1200" height="675" alt="Winteruno Nights: titolo in acciaio sotto la Rocca di Winteruno nella tormenta, con la chiesa di San Martino dentro le mura e un viandante con la lanterna" loading="lazy">
+    <h3>Winteruno Nights</h3>
     <p>Rocca di Winteruno, una Inveruno fantasy sepolta dal gelo.</p>
-    <p class="stato">In progettazione</p>
+    <div class="riga">
+      <p class="stato">In progettazione</p>
+      <button class="voto" type="button" data-gioco="winteruno-nights" aria-label="Mi interessa: Winteruno Nights" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
   <article>
     <img src="img/il-bomber.webp" width="1200" height="675" alt="Stemma GG Interactive come un cartello stradale blu sull’asfalto, con 3,20 euro in monete e un telefono" loading="lazy">
-    <h2>Il Bomber</h2>
+    <h3>Il Bomber</h3>
     <p>Open world satirico a Busto Arsizio: cerchi un lavoro vero e intanto scappi dalla Polizia Locale.</p>
-    <p class="stato">In progettazione</p>
+    <div class="riga">
+      <p class="stato">In progettazione</p>
+      <button class="voto" type="button" data-gioco="il-bomber" aria-label="Mi interessa: Il Bomber" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
   <article>
-    <img src="img/red-train.webp" width="1200" height="675" alt="Stemma GG Interactive in ghisa, smalto rosso e ottone su lamiera chiodata, con carbone e grano" loading="lazy">
-    <h2>Red Train: Tracks of Civil War</h2>
+    <img src="img/red-train.webp" width="1200" height="675" alt="Titolo Red Train: Tracks of Civil War in grandi lettere rosse nella neve, davanti a un treno blindato con cannone e stella rossa, tra carbone, pane nero e spighe di segale" loading="lazy">
+    <h3>Red Train: Tracks of Civil War</h3>
     <p>Russia, 1918. Un survival gestionale sul treno blindato di Trotsky: se finisce il carbone, la rivoluzione si ferma.</p>
-    <p class="stato">In progettazione</p>
+    <div class="riga">
+      <p class="stato">In progettazione</p>
+      <button class="voto" type="button" data-gioco="red-train" aria-label="Mi interessa: Red Train: Tracks of Civil War" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
   <article>
-    <img src="img/volgare.webp" width="1200" height="675" alt="Stemma GG Interactive in oro e lapislazzuli su un tavolo di legno, con fiorini e una daga" loading="lazy">
-    <h2>Volgare: Fantasy Italia</h2>
+    <img src="img/volgare.webp" width="1200" height="675" alt="Stemma GG Interactive in oro e lapislazzuli su un tavolo di legno, con fiorini e una spada" loading="lazy">
+    <h3>Volgare: Fantasy Italia</h3>
     <p>Un JRPG a turni nell’Italia di Dante. Parti da mercenario, evochi Gerione e il Minotauro, e puoi diventare papa o imperatore.</p>
-    <p class="stato">In progettazione</p>
+    <div class="riga">
+      <p class="stato">In progettazione</p>
+      <button class="voto" type="button" data-gioco="volgare" aria-label="Mi interessa: Volgare: Fantasy Italia" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
   <article>
     <img src="img/stanza-180.webp" width="1200" height="675" alt="Stemma GG Interactive in smalto verde e ferro arrugginito su piastrelle rotte, con un mazzo di chiavi" loading="lazy">
-    <h2>Il Creatore di Rumore: Stanza 180</h2>
+    <h3>Il Creatore di Rumore: Stanza 180</h3>
     <p>Italia, prima della Legge Basaglia. Un ragazzo autistico, mai diagnosticato, è chiuso in manicomio. Il rumore nella sua testa prende forma.</p>
-    <p class="stato">In progettazione</p>
+    <div class="riga">
+      <p class="stato">In progettazione</p>
+      <button class="voto" type="button" data-gioco="stanza-180" aria-label="Mi interessa: Il Creatore di Rumore: Stanza 180" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
   <article>
-    <img src="img/economia-industriale.webp" width="1200" height="675" alt="Stemma GG Interactive in rame e petrolio su un tabellone, con dadi, pedine e carte" loading="lazy">
-    <h2>Economia Industriale</h2>
+    <img src="img/economia-industriale.webp" width="1200" height="675" alt="Titolo Economia Industriale in grandi lettere su un tabellone da gioco: lavagna con le formule del profitto, listino di borsa, grattacielo, jet privato e una pedina d’oro gigante che spinge giù le altre" loading="lazy">
+    <h3>Economia Industriale</h3>
     <p>Un gioco da tavolo digitale in cui la concorrenza si batte con marketing, lobby e spionaggio.</p>
-    <p class="stato">Prototipo in Unity</p>
+    <div class="riga">
+      <p class="stato">Prototipo in Unity</p>
+      <button class="voto" type="button" data-gioco="economia-industriale" aria-label="Mi interessa: Economia Industriale" aria-pressed="false" hidden>Mi interessa</button>
+      <span class="avviso" role="status"></span>
+      <span class="totale"></span>
+    </div>
   </article>
+</section>
+
+<section class="dietro dentro">
+  <h2>Chi c’è dietro</h2>
+  <p>Una persona sola, con l’aiuto dell’IA generativa. A Viva l’Italia hanno lavorato anche dei volontari: grazie a loro.</p>
 </section>
 </main>
 
 <footer>
   <div class="dentro">
-    <a href="mailto:info.vivalitalia@gmail.com">info.vivalitalia@gmail.com</a>
+    <span><a href="mailto:info.vivalitalia@gmail.com">info.vivalitalia@gmail.com</a> (provvisoria)</span>
+    <a href="privacy.html">Privacy</a>
     <span>Viva l’Italia è consigliato a un pubblico adulto.</span>
     <span>© 2026 GG Interactive</span>
   </div>
 </footer>
+<script src="voti.js" data-servizio="https://gginteractive.contact-ggiordano.workers.dev/voti" data-chiave="0x4AAAAAAHEYurxt3BHLmq3T"></script>
 </body>
 </html>

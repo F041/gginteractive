@@ -1,5 +1,4 @@
-/* Hallmark · v2.0.0 · genre: editorial · theme: custom · idea: "lo stemma di ogni gioco fa da copertina" · vibe: "officina, metallo, giochi in vetrina" · paper: slate oklch(0.215 0.012 240) · accent: brass oklch(0.80 0.125 83) · faces: Montserrat (il carattere di INTERACTIVE negli stemmi) · hero: featured game · nav: wordmark and language · footer: one line · job: try · redesign: full */
-/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, la griglia era generica; ogni scheda ora mostra lo stemma del suo gioco */
+/* Stile comune a tutte le pagine */
 @font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
   color-scheme:dark;
@@ -18,14 +17,14 @@ img{display:block;width:100%;height:auto}
 a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--color-accent);outline-offset:4px}
-h1,h2,p{margin:0}
-h2{overflow-wrap:break-word;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+h1,h2,h3,p{margin:0}
+h2,h3{overflow-wrap:break-word;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
 p{text-wrap:pretty}
 .dentro{max-width:1400px;margin-inline:auto;padding-inline:var(--gutter)}
 
 header{background:var(--color-top)}
 header .dentro{display:flex;align-items:center;justify-content:space-between;padding-block:var(--space-3)}
-h1{width:clamp(190px,21vw,290px);flex:none}
+.logo{width:clamp(200px,24.7vw,340px);flex:none}
 header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 
 .evidenza{background:var(--color-top);padding-bottom:var(--space-6)}
@@ -40,7 +39,7 @@ header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 
 /* Griglia 3x2: una colonna su telefono, due su tablet, tre su computer */
 .giochi{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-6) var(--space-5);padding-block:var(--space-7)}
-.giochi h2{font-size:24px;font-weight:700;margin:var(--space-3) 0 var(--space-2)}
+.giochi h3{font-size:24px;font-weight:700;margin:var(--space-3) 0 var(--space-2)}
 .stato{color:var(--color-soft);font-size:15px;margin-top:var(--space-2)}
 
 footer{background:var(--color-top);color:var(--color-soft);font-size:15px}
@@ -50,3 +49,38 @@ footer a{color:var(--color-ink)}
 @media(min-width:620px){.giochi{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){.evidenza .dentro{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
 @media(min-width:1000px){.giochi{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* voti */
+.riga{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 var(--space-3);margin-top:var(--space-2)}
+.riga .stato{margin:0}
+.voto{display:inline-flex;align-items:center;gap:var(--space-2);min-height:44px;padding-inline:var(--space-3);background:none;border:1px solid var(--color-soft);color:var(--color-ink);font:600 15px/1.2 var(--font-body);cursor:pointer}
+.voto[hidden]{display:none}
+.voto::before{content:"+";min-width:1ch;text-align:center}
+.voto:hover{border-color:var(--color-accent)}
+.voto[aria-pressed="true"]{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-accent-ink)}
+.voto[aria-pressed="true"]::before{content:"✓"}
+.avviso,.totale{flex-basis:100%;color:var(--color-soft);font-size:15px;text-align:right}
+.avviso:empty,.totale:empty{display:none}
+.azioni :is(.avviso,.totale){text-align:left}
+.antibot{flex-basis:100%}
+
+/* privacy */
+header .marchio{display:block;width:clamp(200px,24.7vw,340px);flex:none}
+.testo{padding-block:var(--space-6) var(--space-7)}
+.testo>*{max-width:68ch}
+.testo h1{width:auto;font-size:clamp(36px,4vw,52px);line-height:1.1;letter-spacing:-.025em;margin-bottom:var(--space-3)}
+.testo h2{font-size:22px;margin:var(--space-5) 0 var(--space-2)}
+.testo p+p,.testo ul+p{margin-top:var(--space-3)}
+.testo ul{margin:var(--space-2) 0 0;padding-left:1.2em}
+
+/* apertura: chi siamo, prima dei giochi */
+.apertura{background:var(--color-top);padding-block:var(--space-5) var(--space-6)}
+.occhiello{color:var(--color-accent);font-size:clamp(17px,1.4vw,20px);font-weight:650}
+.apertura h1{max-width:17ch;margin-top:var(--space-2);font-size:clamp(38px,5.6vw,84px);line-height:1.02;font-weight:750;letter-spacing:-.03em;text-wrap:balance;overflow-wrap:break-word}
+.altri{padding-top:var(--space-7);font-size:clamp(24px,2.7vw,38px);font-weight:650}
+.altri + .giochi{padding-top:var(--space-5)}
+
+.dietro{display:grid;gap:var(--space-3) var(--space-6);padding-bottom:var(--space-7)}
+.dietro h2{font-size:clamp(24px,2.7vw,38px);font-weight:650}
+.dietro p{max-width:46ch;font-size:clamp(18px,1.6vw,23px);line-height:1.45}
+@media(min-width:900px){.dietro{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:baseline}}

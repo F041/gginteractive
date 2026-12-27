@@ -1,0 +1,21 @@
+name = "gginteractive"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ORIGINI = "https://f041.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gginteractive"
+database_id = "b78ba5df-2fe4-4d9f-988d-8ca42fb1a95e"
+
+[[ratelimits]]
+name = "FRENO"
+namespace_id = "1001"
+  [ratelimits.simple]
+  limit = 20
+  period = 60
+
+[triggers]
+crons = ["17 3 1 * *"]
