@@ -56,7 +56,7 @@
       return await new Promise((ok, no) => {
         const fallito = () => { no(new Error("antibot")); return true; };
         id = turnstile.render(riquadro, {
-          sitekey: chiave, action: "voto", appearance: "interaction-only", theme: "dark", language: inglese ? "en" : "it",
+          sitekey: chiave, action: "voto", appearance: "interaction-only", theme: "light", language: inglese ? "en" : "it",
           size: riquadro.clientWidth < 300 ? "compact" : "flexible", retry: "never", "response-field": false,
           callback: ok, "error-callback": fallito, "timeout-callback": fallito, "unsupported-callback": fallito,
         });

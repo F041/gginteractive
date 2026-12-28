@@ -1,10 +1,10 @@
 /* Stile comune a tutte le pagine */
 @font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{
-  color-scheme:dark;
-  --color-paper:oklch(0.215 0.012 240);--color-top:oklch(0.165 0.01 240);
-  --color-ink:oklch(0.96 0.005 240);--color-soft:oklch(0.78 0.012 240);
-  --color-accent:oklch(0.80 0.125 83);--color-accent-hover:oklch(0.87 0.11 86);--color-accent-ink:oklch(0.20 0.03 70);
+  color-scheme:light;
+  --color-paper:oklch(0.925 0.008 95);--color-top:oklch(0.955 0.007 95);
+  --color-ink:oklch(0.20 0.01 60);--color-soft:oklch(0.43 0.012 60);
+  --color-accent:oklch(0.36 0.115 262);--color-accent-hover:oklch(0.28 0.10 262);--color-accent-ink:oklch(0.98 0.005 95);--color-label:oklch(0.36 0.115 262);
   --font-body:Montserrat,"Helvetica Neue",Arial,sans-serif;
   --space-1:4px;--space-2:8px;--space-3:16px;--space-4:24px;--space-5:32px;--space-6:48px;--space-7:80px;
   --gutter:max(4vw,20px);
@@ -75,7 +75,7 @@ header .marchio{display:block;width:clamp(200px,24.7vw,340px);flex:none}
 
 /* apertura: chi siamo, prima dei giochi */
 .apertura{background:var(--color-top);padding-block:var(--space-5) var(--space-6)}
-.occhiello{color:var(--color-accent);font-size:clamp(17px,1.4vw,20px);font-weight:650}
+.occhiello{color:var(--color-label);font-size:clamp(17px,1.4vw,20px);font-weight:650}
 .apertura h1{max-width:17ch;margin-top:var(--space-2);font-size:clamp(38px,5.6vw,84px);line-height:1.02;font-weight:750;letter-spacing:-.03em;text-wrap:balance;overflow-wrap:break-word}
 .altri{padding-top:var(--space-7);font-size:clamp(24px,2.7vw,38px);font-weight:650}
 .altri + .giochi{padding-top:var(--space-5)}
@@ -91,3 +91,5 @@ header .marchio{display:block;width:clamp(200px,24.7vw,340px);flex:none}
 .grande{border:0;padding:0;background:none;width:min(96vw,1600px,calc(94vh * 16 / 9))}
 .schermate .grande button{cursor:zoom-out}
 .grande::backdrop{background:oklch(0.1 0.01 240 / .9)}
+
+header a,footer a,.azioni a:not(.tasto),.testo a,.voto:not([aria-pressed="true"]){color:var(--color-accent)}
