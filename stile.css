@@ -85,12 +85,9 @@ header .marchio{display:block;width:clamp(200px,24.7vw,340px);flex:none}
 .dietro p{max-width:46ch;font-size:clamp(18px,1.6vw,23px);line-height:1.45}
 @media(min-width:900px){.dietro{grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:baseline}}
 
-/* schermate: sul telefono si scorrono di lato, al tocco si aprono grandi senza JavaScript */
-.evidenza .schermate{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;gap:var(--space-3);margin:var(--space-5) auto 0;padding-block:4px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter)}
-.schermate li{scroll-snap-align:start}
+/* schermate: tre miniature prima dei pulsanti, al tocco si aprono grandi senza JavaScript */
+.schermate{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-2);margin:var(--space-4) 0 0;padding:0;list-style:none}
 .schermate button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
-.evidenza .schermate p{margin-top:var(--space-2);color:var(--color-soft);font-size:15px}
 .grande{border:0;padding:0;background:none;width:min(96vw,1600px,calc(94vh * 16 / 9))}
 .schermate .grande button{cursor:zoom-out}
 .grande::backdrop{background:oklch(0.1 0.01 240 / .9)}
-@media(min-width:760px){.evidenza .schermate{grid-auto-columns:minmax(0,1fr);gap:var(--space-4);overflow:visible}}
