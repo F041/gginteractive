@@ -24,7 +24,7 @@
 <body>
 <header>
   <div class="dentro">
-    <div class="logo"><img src="img/logo.svg" width="2138" height="380" alt="GG Interactive"></div>
+    <div class="logo"><img src="img/logo.svg" width="2119" height="380" alt="GG Interactive"></div>
     <a href="en/" lang="en" hreflang="en">English</a>
   </div>
 </header>
@@ -33,7 +33,7 @@
 <section class="apertura">
   <div class="dentro">
     <p class="occhiello">Studio italiano di videogiochi</p>
-    <h1>Partiamo da un libro o da un posto vero.</h1>
+    <h1>Videogiochi con le fonti.</h1>
   </div>
 </section>
 
@@ -43,6 +43,7 @@
     <div>
       <h2>Viva l’Italia</h2>
       <p>Piemonte, 1943-1945. Comandi una brigata partigiana a corto di munizioni.</p>
+      <p class="fonte"><b>Parte da:</b> «Il Monte Rosa è sceso a Milano», di Pietro Secchia e Vincenzo Moscatelli.</p>
   <ul class="schermate" aria-label="Schermate di Viva l’Italia">
     <li>
       <button type="button" popovertarget="viva-sentinella" aria-label="Ingrandisci: una sentinella oltre il torrente, vista dal mirino di un fucile"><img src="img/viva-sentinella-piccola.webp" width="800" height="450" alt="" loading="lazy"></button>
@@ -68,13 +69,57 @@
   </div>
 </section>
 
-<h2 class="altri dentro">Gli altri sei giochi</h2>
+<section class="rapporto dentro">
+  <div class="si">
+    <h2>Fanno per te se…</h2>
+    <ul>
+      <li>ti piace la storia vera, e anche inventarci sopra</li>
+      <li>ti interessa chi comanda, ma anche chi subisce e chi si ribella</li>
+      <li>ti incuriosisce anche il mondo di oggi, e chi ci guadagna</li>
+      <li>finito un gioco, vai a cercare cosa c’era di vero</li>
+    </ul>
+  </div>
+  <div class="no">
+    <h2>Non fanno per te se…</h2>
+    <ul>
+      <li>cerchi la grafica di un gioco ad alto budget</li>
+      <li>la sera vuoi solo temi leggeri</li>
+      <li>preferisci i videogiochi che stanno lontani dalla politica, anche da quella economica</li>
+    </ul>
+  </div>
+</section>
+
+<section class="dolore">
+  <div class="dentro">
+    <div>
+      <h2>Cerchi l’Italia nei videogiochi e trovi solo cartoline?</h2>
+      <p>Qui l’Italia si vede anche quando non fa bella figura.</p>
+    </div>
+    <div>
+      <h2>Nei giochi prendi decisioni politiche ed economiche, e non scontenti mai nessuno?</h2>
+      <p>Quando comandi tu, qualcuno ci rimette e ci prova a fartela pagare.</p>
+    </div>
+  </div>
+</section>
+
+<section class="attacco dentro">
+  <table>
+    <thead><tr><th scope="col">Di solito</th><th scope="col">In questi giochi</th></tr></thead>
+    <tbody>
+      <tr><td>Le risorse bastano per tutto</td><td>Non bastano mai, e scegli a cosa rinunciare</td></tr>
+      <tr><td>La politica fa da sfondo</td><td>La politica la fai o la subisci</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<h2 class="altri dentro" id="giochi">Gli altri sei giochi</h2>
 
 <section class="giochi dentro">
   <article>
     <img src="img/winteruno-nights.webp" width="1200" height="675" alt="Winteruno Nights: titolo in acciaio sotto la Rocca di Winteruno nella tormenta, con la chiesa di San Martino dentro le mura e un viandante con la lanterna" loading="lazy">
     <h3>Winteruno Nights</h3>
     <p>Rocca di Winteruno, una Inveruno fantasy sepolta dal gelo.</p>
+    <p class="fonte"><b>Parte da:</b> Inveruno e la sua chiesa di San Martino.</p>
     <div class="riga">
       <p class="stato">In progettazione</p>
       <button class="voto" type="button" data-gioco="winteruno-nights" aria-label="Mi interessa: Winteruno Nights" aria-pressed="false" hidden>Mi interessa</button>
@@ -86,6 +131,7 @@
     <img src="img/il-bomber.webp" width="1200" height="675" alt="Stemma GG Interactive come un cartello stradale blu sull’asfalto, con 3,20 euro in monete e un telefono" loading="lazy">
     <h3>Il Bomber</h3>
     <p>Open world satirico a Busto Arsizio: cerchi un lavoro vero e intanto scappi dalla Polizia Locale.</p>
+    <p class="fonte"><b>Parte da:</b> la cronaca di Busto Arsizio e i dati sugli annunci di lavoro.</p>
     <div class="riga">
       <p class="stato">In progettazione</p>
       <button class="voto" type="button" data-gioco="il-bomber" aria-label="Mi interessa: Il Bomber" aria-pressed="false" hidden>Mi interessa</button>
@@ -97,6 +143,7 @@
     <img src="img/red-train.webp" width="1200" height="675" alt="Titolo Red Train: Tracks of Civil War in grandi lettere rosse nella neve, davanti a un treno blindato con cannone e stella rossa, tra carbone, pane nero e spighe di segale" loading="lazy">
     <h3>Red Train: Tracks of Civil War</h3>
     <p>Russia, 1918. Un survival gestionale sul treno blindato di Trotsky: se finisce il carbone, la rivoluzione si ferma.</p>
+    <p class="fonte"><b>Parte da:</b> «La mia vita», l’autobiografia di Trotsky.</p>
     <div class="riga">
       <p class="stato">In progettazione</p>
       <button class="voto" type="button" data-gioco="red-train" aria-label="Mi interessa: Red Train: Tracks of Civil War" aria-pressed="false" hidden>Mi interessa</button>
@@ -105,9 +152,10 @@
     </div>
   </article>
   <article>
-    <img src="img/volgare.webp" width="1200" height="675" alt="Stemma GG Interactive in oro e lapislazzuli su un tavolo di legno, con fiorini e una spada" loading="lazy">
+    <img src="img/volgare.webp" width="1200" height="675" alt="Quattro personaggi di spalle guardano Firenze dall’alto, accanto agli stendardi del papa e dell’imperatore; dietro il titolo Volgare c’è una ruota astronomica" loading="lazy">
     <h3>Volgare: Fantasy Italia</h3>
     <p>Un JRPG a turni nell’Italia di Dante. Parti da mercenario, evochi Gerione e il Minotauro, e puoi diventare papa o imperatore.</p>
+    <p class="fonte"><b>Parte da:</b> la «Commedia» di Dante, la «Nuova Cronica» di Villani e «Baudolino» di Umberto Eco.</p>
     <div class="riga">
       <p class="stato">In progettazione</p>
       <button class="voto" type="button" data-gioco="volgare" aria-label="Mi interessa: Volgare: Fantasy Italia" aria-pressed="false" hidden>Mi interessa</button>
@@ -119,6 +167,7 @@
     <img src="img/stanza-180.webp" width="1200" height="675" alt="Stemma GG Interactive in smalto verde e ferro arrugginito su piastrelle rotte, con un mazzo di chiavi" loading="lazy">
     <h3>Il Creatore di Rumore: Stanza 180</h3>
     <p>Italia, prima della Legge Basaglia. Un ragazzo autistico, mai diagnosticato, è chiuso in manicomio. Il rumore nella sua testa prende forma.</p>
+    <p class="fonte"><b>Parte da:</b> il manicomio di Volterra e i graffiti di NOF4.</p>
     <div class="riga">
       <p class="stato">In progettazione</p>
       <button class="voto" type="button" data-gioco="stanza-180" aria-label="Mi interessa: Il Creatore di Rumore: Stanza 180" aria-pressed="false" hidden>Mi interessa</button>
@@ -130,6 +179,7 @@
     <img src="img/economia-industriale.webp" width="1200" height="675" alt="Titolo Economia Industriale in grandi lettere su un tabellone da gioco: lavagna con le formule del profitto, listino di borsa, grattacielo, jet privato e una pedina d’oro gigante che spinge giù le altre" loading="lazy">
     <h3>Economia Industriale</h3>
     <p>Un gioco da tavolo digitale in cui la concorrenza si batte con marketing, lobby e spionaggio.</p>
+    <p class="fonte"><b>Parte da:</b> «Economia industriale», di Christian Garavaglia.</p>
     <div class="riga">
       <p class="stato">Prototipo in Unity</p>
       <button class="voto" type="button" data-gioco="economia-industriale" aria-label="Mi interessa: Economia Industriale" aria-pressed="false" hidden>Mi interessa</button>
@@ -137,6 +187,13 @@
       <span class="totale"></span>
     </div>
   </article>
+</section>
+
+<section class="demo">
+  <div class="dentro">
+    <h2>Viva l’Italia si può già provare.</h2>
+    <div class="azioni"><a class="tasto" href="https://gg-interactive.itch.io/viva-litalia">Prova la demo tecnica</a></div>
+  </div>
 </section>
 
 <section class="dietro dentro">

@@ -93,3 +93,39 @@ header .marchio{display:block;width:clamp(200px,24.7vw,340px);flex:none}
 .grande::backdrop{background:oklch(0.1 0.01 240 / .9)}
 
 header a,footer a,.azioni a:not(.tasto),.testo a,.voto:not([aria-pressed="true"]){color:var(--color-accent)}
+
+/* per chi sono i giochi */
+.rapporto{display:grid;gap:var(--space-5) var(--space-6);padding-block:var(--space-6) 0}
+.rapporto h2{font-size:clamp(25px,2.7vw,38px);font-weight:700}
+.rapporto ul{margin:var(--space-3) 0 0;padding:0;list-style:none}
+.rapporto li{padding:var(--space-2) 0 var(--space-2) 1.7em;text-indent:-1.7em;border-top:1px solid oklch(0.80 0.01 95);text-wrap:pretty}
+.rapporto li::before{content:"✓";display:inline-block;width:1.7em;text-indent:0;color:var(--color-accent);font-weight:700}
+.rapporto .no li::before{content:"✕";color:var(--color-soft)}
+@media(max-width:759px){.rapporto{padding-top:var(--space-5)}.rapporto li{padding-block:6px;line-height:1.4}}
+@media(min-width:760px){.rapporto{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* il fastidio di chi legge e la nostra risposta */
+.rapporto{padding-bottom:var(--space-6)}
+.dolore{background:var(--color-top);padding-block:var(--space-6)}
+.dolore .dentro{display:grid;gap:var(--space-5) var(--space-6)}
+.dolore h2{font-size:clamp(23px,2.3vw,32px);font-weight:700;line-height:1.2;text-wrap:balance}
+.dolore p{margin-top:var(--space-3);max-width:34ch;font-size:clamp(18px,1.6vw,22px);line-height:1.45;text-wrap:pretty}
+@media(max-width:759px){.rapporto{padding-bottom:var(--space-5)}.dolore{padding-block:var(--space-5)}}
+@media(min-width:760px){.dolore .dentro{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto;row-gap:0}.dolore .dentro>div{display:grid;grid-row:span 2;grid-template-rows:subgrid}}
+
+/* il confronto */
+.attacco{padding-block:var(--space-6) 0}
+.attacco table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left}
+.attacco th,.attacco td{width:50%;padding:var(--space-3) var(--space-5) var(--space-3) 0;vertical-align:top;text-wrap:pretty}
+.attacco th{padding-top:0;font-size:clamp(23px,2.3vw,32px);font-weight:700;line-height:1.2;border-bottom:2px solid var(--color-ink)}
+.attacco td{font-size:clamp(17px,1.6vw,22px);line-height:1.4;border-bottom:1px solid oklch(0.76 0.01 95);color:var(--color-soft)}
+.attacco td:last-child{font-weight:600;color:var(--color-ink)}
+@media(max-width:759px){.attacco{padding-top:var(--space-5)}.attacco th,.attacco td{padding-right:var(--space-3)}}
+
+/* le prove: da dove parte ogni gioco, e la demo */
+.fonte{margin-top:var(--space-2);font-size:15px;line-height:1.45;color:var(--color-soft);text-wrap:pretty}
+.demo{background:var(--color-top);padding-block:var(--space-6)}
+.demo .dentro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-4)}
+.demo h2{font-size:clamp(25px,2.7vw,38px);font-weight:700;text-wrap:balance}
+.demo .azioni{margin-top:0}
+.dietro{padding-top:var(--space-6)}
