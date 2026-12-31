@@ -21,4 +21,6 @@ Se arriva un dominio, sostituire `https://f041.github.io/gginteractive/` nei qua
 
 Il titolo di Economia Industriale usa lettere ricavate da [STIX Two](https://github.com/stipub/stixfonts), licenza OFL, modificate.
 
+La copertina de Il Bomber contiene due modelli modificati: [Fiat Grande Punto Dynamic](https://www.blendswap.com/blend/12616) di Galaxist, CC BY 3.0, e [Citroën C3](https://sketchfab.com/3d-models/45058edec718498b8cf2b041e254ea3b) di klaxoneer, CC BY 4.0. Posizioni di lampioni e palazzi © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). I crediti nel piè di pagina sono obbligatori.
+
 Testi e immagini: © 2025-2026 GG Interactive e Viva l'Italia, tutti i diritti riservati.

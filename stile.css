@@ -45,6 +45,8 @@ header a,footer a{display:inline-flex;align-items:center;min-height:44px}
 footer{background:var(--color-top);color:var(--color-soft);font-size:15px}
 footer .dentro{display:flex;flex-wrap:wrap;gap:var(--space-1) var(--space-5);align-items:center;padding-block:var(--space-4)}
 footer a{color:var(--color-ink)}
+footer .crediti{flex-basis:100%;max-width:none;margin:0;font-size:14px;line-height:1.6}
+footer .crediti a{display:inline;min-height:0}
 
 @media(min-width:620px){.giochi{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){.evidenza .dentro{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr)}}
