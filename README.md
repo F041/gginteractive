@@ -8,7 +8,7 @@ Sito statico in HTML e CSS, senza build: i file vanno pubblicati così come sono
 - `stile.css`: stile comune
 - `voti.js`: pulsante "Mi interessa". L'indirizzo della funzione è in `data-servizio`, in fondo alle due pagine iniziali. Quando si aggiunge un voto carica Turnstile, l'antibot di Cloudflare.
 - `voti/`: funzione Cloudflare che salva i voti, con le sue prove (`npm test`)
-- `img/`: logo, icona, anteprima per i social e un'immagine per ogni gioco, modelli 3D fatti con Blender. `viva-*`: tre schermate prese dal sito di Viva l'Italia, ognuna anche in versione piccola.
+- `img/`: logo, icona (`favicon.svg`; `favicon-32.png` per i browser che non leggono l'SVG, `apple-touch-icon.png` per la schermata Home: se cambia il disegno vanno rifatte), anteprima per i social e un'immagine per ogni gioco, modelli 3D fatti con Blender. `viva-*`: tre schermate prese dal sito di Viva l'Italia, ognuna anche in versione piccola.
 - `fonts/`: Montserrat, con licenza OFL nella stessa cartella
 
 Per aggiungere un gioco, copiare un blocco `<article>` in entrambi i file HTML: le schede si dispongono da sole.
