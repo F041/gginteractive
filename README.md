@@ -17,7 +17,9 @@ Per vederlo in locale: `python3 -m http.server`, poi http://localhost:8000
 
 Ogni pagina dichiara da dove può caricare file e a chi può inviare dati (`Content-Security-Policy`). Se cambia l'indirizzo della funzione, va cambiato anche lì.
 
-Se arriva un dominio, sostituire `https://f041.github.io/gginteractive/` nei quattro file HTML, aggiungere un file `CNAME` e mettere il nuovo indirizzo in `ORIGINI` di `voti/wrangler.toml`.
+Per i motori di ricerca: `sitemap.xml` elenca le quattro pagine e il blocco `application/ld+json` in testa alle due pagine iniziali ripete nomi e descrizioni dei giochi. Se cambia un testo, va cambiato anche lì.
+
+Se arriva un dominio, sostituire `https://f041.github.io/gginteractive/` nei quattro file HTML e in `sitemap.xml`, aggiungere un file `CNAME` e mettere il nuovo indirizzo in `ORIGINI` di `voti/wrangler.toml`.
 
 Il titolo di Economia Industriale usa lettere ricavate da [STIX Two](https://github.com/stipub/stixfonts), licenza OFL, modificate.
 
